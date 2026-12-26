@@ -4,6 +4,11 @@
   "workspaces": [
     "apps/*"
   ],
+  "scripts": {
+    "dev": "nx run-many -t dev -p web api",
+    "dev:web": "nx run web:dev",
+    "dev:api": "nx run api:dev"
+  },
   "devDependencies": {
     "@nx/js": "24.1.1",
     "@nx/react": "24.1.1",
